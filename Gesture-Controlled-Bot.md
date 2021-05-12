@@ -26,10 +26,12 @@ gesture control has been developed for sign language and facial recognition for 
 1. Construction application.
 
 1. Industrial application for trolly control, lift control, etc.
+1. Virtual reality.
 
 1. Remote surveillance.
 
 1. Hand gesture controlled robot can be used by physically challenged in wheelchairs.
+
 
 
 
@@ -58,9 +60,11 @@ gesture control has been developed for sign language and facial recognition for 
 
 [Design-and-Implementation-of-Gesture-Controlled-Robotic-Arm-for-Industrial-Applications](https://www.researchgate.net/publication/322263316_Design_and_Implementation_of_Gesture_Controlled_Robotic_Arm_for_Industrial_Applications)
 ## *Reference
-1.  [Design-and-Implementation-of-Gesture-Controlled-Robotic-Arm-for-Industrial-Applications](https://www.researchgate.net/publication/322263316_Design_and_Implementation_of_Gesture_Controlled_Robotic_Arm_for_Industrial_Applications)
-1.  [Robotic arm controlled by hand gestures](https://smartbuilds.io/diy-robot-arm-arduino-hand-gestures/)
-1.  [Video of gesture controlled bot](https://www.youtube.com/watch?v=F0ZvF-FbCr0)
-1.  [Videos on some gesture controlled robots](https://www.youtube.com/watch?v=ouda7E6OGUU)
+1. [Design-and-Implementation-of-Gesture-Controlled-Robotic-Arm-for-Industrial-Applications](https://www.researchgate.net/publication/322263316_Design_and_Implementation_of_Gesture_Controlled_Robotic_Arm_for_Industrial_Applications)
+1. [Gesture controlled robot for military purpose](https://www.researchgate.net/publication/265425730_GESTURE_CONTROLLED_ROBOT_FOR_MILITARY_PURPOSE#:~:text=In%20spite%20of%20the%20fact,Unmanned%20ground%20vehicles%20(UGVs).)
+1. [Hand gesture controlled all terrain robot using bluetooth](https://www.elementzonline.com/download/elementz_0991893001480487879HAND%20GESTURE%20CONTROLLED%20allterrain%20ROBOT%20using%20bt%20ppt.pdf)
+1. [Robotic arm controlled by hand gestures](https://smartbuilds.io/diy-robot-arm-arduino-hand-gestures/)
+1. [Video of gesture controlled bot](https://www.youtube.com/watch?v=F0ZvF-FbCr0)
+1. [Videos on some gesture controlled robots](https://www.youtube.com/watch?v=ouda7E6OGUU)
 
 
