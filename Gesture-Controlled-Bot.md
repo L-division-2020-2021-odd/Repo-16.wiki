@@ -62,7 +62,7 @@ detect gesture and advanced features such as finger counts that provide differen
 
 ![](https://circuitdigest.com/sites/default/files/inlineimages/u2/Hand-Gesture-Controlled-Robotic-Arm-using-Arduino-Nano-Setup.jpg)
 
-[Design-and-Implementation-of-Gesture-Controlled-Robotic-Arm-for-Industrial-Applications](https://www.researchgate.net/publication/322263316_Design_and_Implementation_of_Gesture_Controlled_Robotic_Arm_for_Industrial_Applications)
+
 ## *Reference
 1. [Design-and-Implementation-of-Gesture-Controlled-Robotic-Arm-for-Industrial-Applications](https://www.researchgate.net/publication/322263316_Design_and_Implementation_of_Gesture_Controlled_Robotic_Arm_for_Industrial_Applications)
 1. [Gesture controlled robot for military purpose](https://www.researchgate.net/publication/265425730_GESTURE_CONTROLLED_ROBOT_FOR_MILITARY_PURPOSE#:~:text=In%20spite%20of%20the%20fact,Unmanned%20ground%20vehicles%20(UGVs).)
