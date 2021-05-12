@@ -58,9 +58,9 @@ gesture control has been developed for sign language and facial recognition for 
 
 [Design-and-Implementation-of-Gesture-Controlled-Robotic-Arm-for-Industrial-Applications](https://www.researchgate.net/publication/322263316_Design_and_Implementation_of_Gesture_Controlled_Robotic_Arm_for_Industrial_Applications)
 ## *Reference
-1. [Design-and-Implementation-of-Gesture-Controlled-Robotic-Arm-for-Industrial-Applications](https://www.researchgate.net/publication/322263316_Design_and_Implementation_of_Gesture_Controlled_Robotic_Arm_for_Industrial_Applications)
-2. [Robotic arm controlled by hand gestures](https://smartbuilds.io/diy-robot-arm-arduino-hand-gestures/)
-3. [Video of gesture controlled bot](https://www.youtube.com/watch?v=F0ZvF-FbCr0)
-4. [Videos on some gesture controlled robots](https://www.youtube.com/watch?v=ouda7E6OGUU)
+1.  [Design-and-Implementation-of-Gesture-Controlled-Robotic-Arm-for-Industrial-Applications](https://www.researchgate.net/publication/322263316_Design_and_Implementation_of_Gesture_Controlled_Robotic_Arm_for_Industrial_Applications)
+1.  [Robotic arm controlled by hand gestures](https://smartbuilds.io/diy-robot-arm-arduino-hand-gestures/)
+1.  [Video of gesture controlled bot](https://www.youtube.com/watch?v=F0ZvF-FbCr0)
+1.  [Videos on some gesture controlled robots](https://www.youtube.com/watch?v=ouda7E6OGUU)
 
 
