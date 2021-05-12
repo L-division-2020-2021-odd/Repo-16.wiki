@@ -47,3 +47,4 @@ gesture control has been developed for sign language and facial recognition for 
 |Metal Robot Chassis Small|150|![](https://techmaharaja.com/wp-content/uploads/2019/12/advancechassis.png)|
 |DC 12V Geared Motor|149|![](https://imgaz2.staticbg.com/thumb/view/oaupload/banggood/images/0F/9F/5f2cb899-bf5e-4185-8148-94468a25af36.jpg)|
 |Robot Wheels|29|![](https://5.imimg.com/data5/KE/AK/MY-4235473/wheel-big-500x500.jpg)|
+|Hand Glove|250|![](https://www.schenker-tech.de/wp-content/uploads/prime-2-small-480x720.png)|
