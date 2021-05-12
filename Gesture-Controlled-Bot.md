@@ -48,3 +48,18 @@ gesture control has been developed for sign language and facial recognition for 
 |DC 12V Geared Motor|149|![](https://imgaz2.staticbg.com/thumb/view/oaupload/banggood/images/0F/9F/5f2cb899-bf5e-4185-8148-94468a25af36.jpg)|
 |Robot Wheels|29|![](https://5.imimg.com/data5/KE/AK/MY-4235473/wheel-big-500x500.jpg)|
 |Hand Glove|250|![](https://www.schenker-tech.de/wp-content/uploads/prime-2-small-480x720.png)|
+
+## *Images Of Some Gesture Controlled Bots
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTulX9YgmbF052jMeVgpZHT-iaSv8tQWZxuQ&usqp=CAU)
+
+![](https://spectrum.ieee.org/image/MjgyNzY0MA.jpeg)
+
+![](https://circuitdigest.com/sites/default/files/inlineimages/u2/Hand-Gesture-Controlled-Robotic-Arm-using-Arduino-Nano-Setup.jpg)
+
+[Design-and-Implementation-of-Gesture-Controlled-Robotic-Arm-for-Industrial-Applications](https://www.researchgate.net/publication/322263316_Design_and_Implementation_of_Gesture_Controlled_Robotic_Arm_for_Industrial_Applications)
+## *Reference
+1. [Design-and-Implementation-of-Gesture-Controlled-Robotic-Arm-for-Industrial-Applications](https://www.researchgate.net/publication/322263316_Design_and_Implementation_of_Gesture_Controlled_Robotic_Arm_for_Industrial_Applications)
+2. [Robotic arm controlled by hand gestures](https://smartbuilds.io/diy-robot-arm-arduino-hand-gestures/)
+3. [Video of gesture controlled bot](https://www.youtube.com/watch?v=F0ZvF-FbCr0)
+
+
