@@ -38,7 +38,7 @@ detect gesture and advanced features such as finger counts that provide differen
 
 
 
-## *Components required are:
+## *Components required to build an gesture controlled bot:
 | NAME                           | PRICE in INR      |IMAGE                                 |
 |--------------------------------|-------------------|--------------------------------------|
 |Arduino Nano R3|280|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmLvuR72tvW8M7JHPPcqlQhbrXD6JJVr4ig&usqp=CAU)|
