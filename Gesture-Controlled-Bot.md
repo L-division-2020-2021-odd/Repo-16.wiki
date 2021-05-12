@@ -17,7 +17,7 @@ Devices that work on this technology usually follow these stages. Still, their d
 You might be aware of gesture controls available on the Pixel 4. Users can skip tracks, increase or decrease volume, or silence calls without even laying a finger on the device. They can swipe or wave their hands over the phone to carry out these tasks. Similarly, DJI’s Spark can be controlled using gestures. Users can pilot the drone or capture photos from the drone’s camera with hand gestures.
 gesture control has been developed for sign language and facial recognition for disabled persons. Likewise, speech recognition can aid the physically or mentally impaired. There are many different companies developing this type of technology and continuing to improve this sector of the industry.
 
-## *Gesture Controlled Robots Applications
+## *Gesture Controlled Robots Applications:
 
 1. Military application to control robotics
 
@@ -63,7 +63,7 @@ detect gesture and advanced features such as finger counts that provide differen
 ![](https://circuitdigest.com/sites/default/files/inlineimages/u2/Hand-Gesture-Controlled-Robotic-Arm-using-Arduino-Nano-Setup.jpg)
 
 
-## *Reference
+## *References:
 1. [Design-and-Implementation-of-Gesture-Controlled-Robotic-Arm-for-Industrial-Applications](https://www.researchgate.net/publication/322263316_Design_and_Implementation_of_Gesture_Controlled_Robotic_Arm_for_Industrial_Applications)
 1. [Gesture controlled robot for military purpose](https://www.researchgate.net/publication/265425730_GESTURE_CONTROLLED_ROBOT_FOR_MILITARY_PURPOSE#:~:text=In%20spite%20of%20the%20fact,Unmanned%20ground%20vehicles%20(UGVs).)
 1. [Hand gesture controlled all terrain robot using bluetooth](https://www.elementzonline.com/download/elementz_0991893001480487879HAND%20GESTURE%20CONTROLLED%20allterrain%20ROBOT%20using%20bt%20ppt.pdf)
