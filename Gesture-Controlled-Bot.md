@@ -55,7 +55,7 @@ detect gesture and advanced features such as finger counts that provide differen
 |Robot Wheels|29|![](https://5.imimg.com/data5/KE/AK/MY-4235473/wheel-big-500x500.jpg)|
 |Hand Glove|250|![](https://www.schenker-tech.de/wp-content/uploads/prime-2-small-480x720.png)|
 
-## *Images Of Some Gesture Controlled Bots
+## *Images Of Some Gesture Controlled Bots:
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTulX9YgmbF052jMeVgpZHT-iaSv8tQWZxuQ&usqp=CAU)
 
 ![](https://spectrum.ieee.org/image/MjgyNzY0MA.jpeg)
