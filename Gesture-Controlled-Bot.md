@@ -74,6 +74,9 @@ detect gesture and advanced features such as finger counts that provide differen
 1. [Video of gesture controlled bot](https://www.youtube.com/watch?v=F0ZvF-FbCr0)
 1. [Videos on some gesture controlled robots](https://www.youtube.com/watch?v=ouda7E6OGUU)
 1. [TIIC IDC 2015 – Team 1240 “Gesture Controlled Robotic Arm ”](https://www.youtube.com/watch?v=AUseKV4cGWU)
+1. [Gesture Recognition Technology](https://www.palizafzar.com/en/articles/gesture-recognition-technology/)
+1. [Benefits of gesture control interface in kiosks](https://www.bbntimes.com/technology/benefits-of-gesture-control-interface-in-kiosks)
+1. [Is gesture control technology the way of the future](https://viralwolf.com/gesture-control-technology-future/#:~:text=What%20is%20Gesture%20Control%20Technology%3F%20Gesture%20control%20tech,Gesture%20control%20games%20can%20recognize%20entire%20body%20movements.)
 
 
 
