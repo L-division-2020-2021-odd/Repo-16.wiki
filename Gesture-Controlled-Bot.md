@@ -73,6 +73,7 @@ detect gesture and advanced features such as finger counts that provide differen
 1. [Gesture controlled robot © GPL3+](https://create.arduino.cc/projecthub/357221/gesture-controlled-robot-74c5a5)
 1. [Video of gesture controlled bot](https://www.youtube.com/watch?v=F0ZvF-FbCr0)
 1. [Videos on some gesture controlled robots](https://www.youtube.com/watch?v=ouda7E6OGUU)
+1. [TIIC IDC 2015 – Team 1240 “Gesture Controlled Robotic Arm ”](https://www.youtube.com/watch?v=AUseKV4cGWU)
 
 
 
