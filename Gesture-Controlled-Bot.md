@@ -39,6 +39,7 @@ detect gesture and advanced features such as finger counts that provide differen
 
 
 ## *Components required to build an gesture controlled bot:
+(NOTE: The below components may vary for different models of gesture controlled robots)
 | NAME                           | PRICE in INR      |IMAGE                                 |
 |--------------------------------|-------------------|--------------------------------------|
 |Arduino Nano R3|280|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmLvuR72tvW8M7JHPPcqlQhbrXD6JJVr4ig&usqp=CAU)|
@@ -69,6 +70,7 @@ detect gesture and advanced features such as finger counts that provide differen
 1. [Robotic arm controlled by hand gestures](https://smartbuilds.io/diy-robot-arm-arduino-hand-gestures/)
 1. [  GESTURE CONTROLLED ROBOT PPT](https://vdocument.in/gesture-controlled-robot-ppt.html)
 1. [A STUDY ON GESTURE CONTROL ARDIUNO ROBOT](https://www.ijsdr.org/papers/IJSDR1805055.pdf)
+1. [Gesture controlled robot © GPL3+](https://create.arduino.cc/projecthub/357221/gesture-controlled-robot-74c5a5)
 1. [Video of gesture controlled bot](https://www.youtube.com/watch?v=F0ZvF-FbCr0)
 1. [Videos on some gesture controlled robots](https://www.youtube.com/watch?v=ouda7E6OGUU)
 
