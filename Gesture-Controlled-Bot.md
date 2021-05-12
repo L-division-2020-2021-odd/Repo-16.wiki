@@ -27,7 +27,10 @@ gesture control has been developed for sign language and facial recognition for 
 
 1. Industrial application for trolly control, lift control, etc.
 1. Virtual reality.
-
+1. The robot is applicable in hazardous environment where a camera can be attached to the robot and can be
+viewed by the user who is in his station. This system can also be employed in medical field where miniature robot are
+created that can help doctors for efficient surgery operations For more efficient response, threshold values can be used to
+detect gesture and advanced features such as finger counts that provide different functional commands can be used.
 1. Remote surveillance.
 
 1. Hand gesture controlled robot can be used by physically challenged in wheelchairs.
@@ -64,7 +67,10 @@ gesture control has been developed for sign language and facial recognition for 
 1. [Gesture controlled robot for military purpose](https://www.researchgate.net/publication/265425730_GESTURE_CONTROLLED_ROBOT_FOR_MILITARY_PURPOSE#:~:text=In%20spite%20of%20the%20fact,Unmanned%20ground%20vehicles%20(UGVs).)
 1. [Hand gesture controlled all terrain robot using bluetooth](https://www.elementzonline.com/download/elementz_0991893001480487879HAND%20GESTURE%20CONTROLLED%20allterrain%20ROBOT%20using%20bt%20ppt.pdf)
 1. [Robotic arm controlled by hand gestures](https://smartbuilds.io/diy-robot-arm-arduino-hand-gestures/)
+1. [  GESTURE CONTROLLED ROBOT PPT](https://vdocument.in/gesture-controlled-robot-ppt.html)
+1. [A STUDY ON GESTURE CONTROL ARDIUNO ROBOT](https://www.ijsdr.org/papers/IJSDR1805055.pdf)
 1. [Video of gesture controlled bot](https://www.youtube.com/watch?v=F0ZvF-FbCr0)
 1. [Videos on some gesture controlled robots](https://www.youtube.com/watch?v=ouda7E6OGUU)
+
 
 
