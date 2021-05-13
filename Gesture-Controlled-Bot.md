@@ -40,20 +40,20 @@ detect gesture and advanced features such as finger counts that provide differen
 
 ## *Components required to build an gesture controlled bot:
 (NOTE: The below components may vary for different models of gesture controlled robots)
-| NAME                           | PRICE in INR      |IMAGE                                 |
-|--------------------------------|-------------------|--------------------------------------|
-|Arduino Nano R3|280|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmLvuR72tvW8M7JHPPcqlQhbrXD6JJVr4ig&usqp=CAU)|
-|Arduino UNO|1600|![](https://rukminim1.flixcart.com/image/416/416/electronic-hobby-kit/w/z/t/arduino-uno-328p-rotobotix-original-imaebvy6rqm3ad7q.jpeg?q=70)|
-|IMU(6 degree of freedom)|450|![](https://robokits.co.in/bmz_cache/6/6729d7438dd63c7ead17ea789eae4b5a.image.500x375.jpg)|
-|433 Mhz RF Transmitter and Receiver|207|![](https://5.imimg.com/data5/RC/LM/MY-45609829/433mhz-rf-transmitter-module-receiver-module-500x500.png)|
-|Dual H-bridge motor drivers L298|250|![](https://res.cloudinary.com/webstore/image/fetch/w_450,c_limit,c_fit,f_auto,e_trim/http%3A%2F%2Fp.luckyretail.com%2FUploadfile%2F20160530%2F016326%2F016326-2.jpg)|
-|9V Battery|20|![](https://image.shutterstock.com/image-photo/9v-battery-isolated-on-white-260nw-40543384.jpg)|
-|Rechargeable Battery,Lithium ion|2000|![](https://5.imimg.com/data5/BU/CD/CO/SELLER-3029814/hp-pavilion-dv2000-battrey-500x500.jpg)|
-|Breadboard|220|![](https://5.imimg.com/data5/SW/AT/QP/SELLER-2251292/breadboard-gl12-500x500.jpg)|
-|Metal Robot Chassis Small|150|![](https://techmaharaja.com/wp-content/uploads/2019/12/advancechassis.png)|
-|DC 12V Geared Motor|149|![](https://imgaz2.staticbg.com/thumb/view/oaupload/banggood/images/0F/9F/5f2cb899-bf5e-4185-8148-94468a25af36.jpg)|
-|Robot Wheels|29|![](https://5.imimg.com/data5/KE/AK/MY-4235473/wheel-big-500x500.jpg)|
-|Hand Glove|250|![](https://www.schenker-tech.de/wp-content/uploads/prime-2-small-480x720.png)|
+| NAME                           | PRICE in INR  |ELECTRICAL/MECHANICAL |IMAGE          |
+|--------------------------------|---------------|----------------------|---------------|
+|Arduino Nano R3|280||![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmLvuR72tvW8M7JHPPcqlQhbrXD6JJVr4ig&usqp=CAU)|
+|Arduino UNO|1600||![](https://rukminim1.flixcart.com/image/416/416/electronic-hobby-kit/w/z/t/arduino-uno-328p-rotobotix-original-imaebvy6rqm3ad7q.jpeg?q=70)|
+|IMU(6 degree of freedom)|450||![](https://robokits.co.in/bmz_cache/6/6729d7438dd63c7ead17ea789eae4b5a.image.500x375.jpg)|
+|433 Mhz RF Transmitter and Receiver|207||![](https://5.imimg.com/data5/RC/LM/MY-45609829/433mhz-rf-transmitter-module-receiver-module-500x500.png)|
+|Dual H-bridge motor drivers L298|250||![](https://res.cloudinary.com/webstore/image/fetch/w_450,c_limit,c_fit,f_auto,e_trim/http%3A%2F%2Fp.luckyretail.com%2FUploadfile%2F20160530%2F016326%2F016326-2.jpg)|
+|9V Battery|20||![](https://image.shutterstock.com/image-photo/9v-battery-isolated-on-white-260nw-40543384.jpg)|
+|Rechargeable Battery,Lithium ion|2000||![](https://5.imimg.com/data5/BU/CD/CO/SELLER-3029814/hp-pavilion-dv2000-battrey-500x500.jpg)|
+|Breadboard|220||![](https://5.imimg.com/data5/SW/AT/QP/SELLER-2251292/breadboard-gl12-500x500.jpg)|
+|Metal Robot Chassis Small|150||![](https://techmaharaja.com/wp-content/uploads/2019/12/advancechassis.png)|
+|DC 12V Geared Motor|149||![](https://imgaz2.staticbg.com/thumb/view/oaupload/banggood/images/0F/9F/5f2cb899-bf5e-4185-8148-94468a25af36.jpg)|
+|Robot Wheels|29||![](https://5.imimg.com/data5/KE/AK/MY-4235473/wheel-big-500x500.jpg)|
+|Hand Glove|250||![](https://www.schenker-tech.de/wp-content/uploads/prime-2-small-480x720.png)|
 
 The components of Gesture Controlled Robot may vary from one project to another. The cost of each component may also vary with type of project.
 
