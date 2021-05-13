@@ -65,7 +65,7 @@ _Table 5: Identified Functions_
 ## Problem definition version 1.3:-
 _Design a multi-purpose gesture controlled robotic arm, which is user friendly and compact in design._
 _It should withstand a maximum load of 100 kg, should reach a height of 12 feet, should cover distance with a speed of_
-_1 m/s, Budget to build should be limited to INR 20,000 and it should work for minimum of 3 hrs. Bot should alarm the user _
+_1 m/s, Budget to build should be limited to INR 20,000 and it should work for minimum of 3 hrs. Bot should alarm the user_
 _when the battery is crucially low and should receive the signals from a farther distance._
 _It should be efficient enough to move in all directions and the arm should be able to move both vertically and horizontally._
 
