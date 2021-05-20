@@ -1,5 +1,5 @@
 ## Need statement
-GESTURE CONTROLLED ROBOT
+A mini supermarket requires a lot of loading and organization tasks to be done. As the work requires picking and dropping actions hence the owner of the mini market needs a gesture controlled pick and drop robot for this task.
 ## Questions and answers
 _Table 1: Questions and answers_
 |SL.NO:|QUESTIONS|ANSWERS|OBJECTIVE|CONSTRAINT|FUNCTIONS|
