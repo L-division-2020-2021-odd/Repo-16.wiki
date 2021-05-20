@@ -4,7 +4,7 @@ GESTURE CONTROLLED ROBOT
 _Table 1: Questions and answers_
 |SL.NO:|QUESTIONS|ANSWERS|OBJECTIVE|CONSTRAINT|FUNCTIONS|
 |------|---------|-------|---------|----------|---------|
-|1.|For what purpose do you require a gesture controlled robot?|Multi-purpose robotic arm for Super-market|YES|-|-|
+|1.|For what purpose do you require a gesture controlled robot?|Pick and drop robot|YES|-|-|
 |2.|How much load should it be able to lift?|100 kg|-|YES|-|
 |3.|Maximum height it can reach |12 feet|-|YES|-|
 |4.|Should the machine be user friendly?|YES|YES|-|-|
