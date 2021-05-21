@@ -1,6 +1,6 @@
 # Establishing Functions
 `Table 1: List of all identified functions`
-|SL NO|	List all Functions identified for your need statement|
+|SL.NO|FUNCTIONS|
 |-----|------------------------------------------------------|
 |1|Hold objects|
 |2|Drop objects|
