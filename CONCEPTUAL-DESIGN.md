@@ -18,8 +18,7 @@
 
 # Function tree
 
-![Screenshot (8)](https://user-images.githubusercontent.com/83579266/119007667-12c13780-b9af-11eb-98f4-d642e6e6c0d6.png)
-
+![Screenshot (10)](https://user-images.githubusercontent.com/83579266/119215912-422a8e00-baee-11eb-9a05-de9241d5d6ab.png)
 
 
 
