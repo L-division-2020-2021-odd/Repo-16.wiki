@@ -23,7 +23,7 @@
 # MORPHOLOGICAL CHART
 |SL.NO|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-----|---------|------|------|------|------|
-|1|Movement of bot| DC motor| Stepper motor| Servo motor| BLDC motor|	
+|1|Movement of bot|![](https://in.element14.com/productimages/large/en_GB/2507574-40.jpg)DC motor| Stepper motor| Servo motor| BLDC motor|	
 |2|Sending signals| Accelerometer| Potentiometer| Flex sensors| Arduino Uno|	
 |3|Recieving signals| Accelerometer| Potentiometer |Flex sensors| Arduino Uno	
 |4|Battery indication| Speaker| LCD screen display| Led indicator| Buzzer|	
