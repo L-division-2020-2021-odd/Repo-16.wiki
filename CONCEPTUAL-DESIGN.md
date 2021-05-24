@@ -35,6 +35,6 @@
 |10|Hold objects| Three-jaw gripper| Parallel motion | two-jaw gripper| Multi-finger gripper|	
 |11|Movement of arm| DC motor| Stepper motor| Servo motor| BLDC motor|
 |12|Sensing Obstacles| Proximity sensor| Ultrasonic sensors| Photoelectric sensor| IR sensor|	
-
+|13|Brakes|Disc brakes| Caliper brakes| Rim brakes| Cantilever brakes|	
 
 
