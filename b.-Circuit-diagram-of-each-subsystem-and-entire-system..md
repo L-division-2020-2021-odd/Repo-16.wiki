@@ -1,4 +1,4 @@
-# CIRCUIT DIAGRAM OF SUBSYSTEM
+# CIRCUIT DIAGRAM OF SUBSYSTEMS
 ## 1) CIRCUIT DIAGRAM OF OPERATION SUBSYSTEM
 ![Screenshot (167)](https://user-images.githubusercontent.com/83579266/125333808-4c3b7100-e368-11eb-8f31-b5d896af4b46.png)
                                                         
