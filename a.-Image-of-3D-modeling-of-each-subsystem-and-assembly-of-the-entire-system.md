@@ -1,4 +1,4 @@
-#  1] 3D MODELS
+#  1] 3D MODELS OF SUBSYSTEMS
 ##   1.1 OPERATIONS SUBSYSTEM
 ![Screenshot (33)](https://user-images.githubusercontent.com/83578750/125730652-ac99e1a4-0618-475d-9820-399f93485afd.png)
 
@@ -9,3 +9,6 @@
 ![Screenshot (86)](https://user-images.githubusercontent.com/83587252/124719018-56064400-df24-11eb-8ab6-0142b80eca85.png)
 
 ![Screenshot (59)](https://user-images.githubusercontent.com/83587252/124719079-64546000-df24-11eb-8178-417ee0c7d6af.png)
+
+#  2] 3D MODEL OF ASSEMBLY
+![Screenshot (32)](https://user-images.githubusercontent.com/83578750/125727715-c014218d-fbb2-46d5-ad5e-0a08ebea9e0f.png)
