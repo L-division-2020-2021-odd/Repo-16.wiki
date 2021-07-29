@@ -1,4 +1,4 @@
-# FLOW CHARTS OF SUBSYSTEM 
+# FLOW CHARTS OF SUBSYSTEMS
 ## 1) FLOW CHART OF OPERATION SUBSYSTEM
 ![Flowchart2](https://user-images.githubusercontent.com/83578750/125773284-5763b24e-0aac-4c7d-aa8c-5a0e8a19494f.png)
 
@@ -11,5 +11,5 @@
 
 
 
-#  FLOW CHART OF ENTIRE SUBSYSTEM
+#  FLOW CHART OF ENTIRE SYSTEM
 ![Flowchart](https://user-images.githubusercontent.com/83578750/125770192-ad2fe64f-8f2a-4f7d-ac9b-e5687b852e3d.png)
