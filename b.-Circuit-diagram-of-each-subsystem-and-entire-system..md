@@ -10,6 +10,10 @@
 
                                                        The circuit diagram is done in circuit.io platform
 
+
+## 3) CIRCUIT DIAGRAM OF INDICATION SUBSYSTEM
+![Indication CIRCUIT](https://user-images.githubusercontent.com/83587252/124782639-00e92300-df62-11eb-9c3e-7c5b5d674955.png)
+
 # INTEGRATED CIRCUIT DIAGRAM
 |ROBOT SECTION|CONTROLLER SECTION|
 |-------------|------------------|
