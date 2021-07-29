@@ -1,4 +1,4 @@
-# 1] Motor sizing
+#  1] Motor sizing
 ## 1.1 DC motor
 Assuming 
 Maximum load to be lifted : 0.1kg
