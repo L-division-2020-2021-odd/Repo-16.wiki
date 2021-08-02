@@ -12,6 +12,8 @@ https://user-images.githubusercontent.com/83578750/127839398-a2240ab5-c178-488e-
 |||![servo2_1](https://user-images.githubusercontent.com/83579266/127859164-b22201ca-ffc4-41c7-894a-9a19429bc8d9.gif)servo 2|
 |Servo 3(arm2) & servo 4(gripper) rotation|![servo 3 4_1](https://user-images.githubusercontent.com/83579266/127858968-fccef57e-45ae-4602-b0cd-eed79ceb0727.gif)|![servo3_1](https://user-images.githubusercontent.com/83579266/127859209-23ae86dd-8d4e-4414-aaca-a5f25cc63dcd.gif)servo 3|
 |||![servo4_1](https://user-images.githubusercontent.com/83579266/127859191-b82eb7b4-3ddd-4f58-9809-92d0ea7308c1.gif)servo 4|
+|Obstacle sensing |![ultra_1](https://user-images.githubusercontent.com/83579266/127860968-29e7351d-22ef-4070-818b-145af4945518.gif)|
+
 
 
 
