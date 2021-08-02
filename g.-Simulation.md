@@ -1,6 +1,5 @@
 ### 1. 3D Modelling Simulation GIF
 
-https://user-images.githubusercontent.com/83578750/127839398-a2240ab5-c178-488e-9993-2279afcbc178.mp4
 |MOVEMENT OF BOT|FRONT WHEELS | REAR WHEELS|
 |---------------|-------------|------------|
 |FORWARD|![front_1](https://user-images.githubusercontent.com/83579266/127863689-6c8293d2-b8db-4885-b685-5503114b2f42.gif)|![back_1](https://user-images.githubusercontent.com/83579266/127863639-db28421a-1571-411a-9a28-118d18f882b3.gif)|
